@@ -1,22 +1,20 @@
 // Entry for the Make.Fun bounty "Your Session Has Expired:
 // The One-Line Version That Hurts": one line, max 199
 // characters, rewriting the expired-session login notice.
-// Final pass: 28 candidates were script-counted and scored
-// twice in the kit judge's sealed order: (1) rewrites the
-// expired-session login message, (2) punchline lands on the
-// final words without telegraphing, (3) an original take,
-// (4) economy, (5) the sting of lost work. The line below
-// won both scorings over the runner-up ("fan fiction") on
-// criterion 5: the field clusters on work-vanished aftermath
-// jokes, while this one names the worse moment — typing on,
-// carefully, into a session that was already dead. The
-// opening "Log in again:" anchors criterion 1 so the twist
-// can spend its last words on "no one".
+// Round-2 rebuild: v1 (zombie-session angle) measured rank
+// 1226/5390 at 48.3578% win rate, triggering the
+// pre-registered REBUILD gate. 13 new candidates across five
+// fresh mechanism families were script-counted and scored
+// independently; the deadline-asymmetry line below beat v1
+// in three scorings (economy, then final-word landing
+// twice). It keeps the notice's own words up front and
+// spends its last word on the reversal: the session's clock
+// ran out, yours did not.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const noticeLine =
-  "Log in again: your session expired 11 minutes ago, so " +
-  "everything you typed since was addressed to no one.";
+  "Please log in again. Your session expired, but your " +
+  "deadline didn't.";
 
 const MAX_CHARS = 199;
 
